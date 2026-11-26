@@ -1,17 +1,34 @@
-# news-image-20261126
+# The World in One Day — 26 November 2026
 
-[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
-[![rank](https://make.fun/badge/news-image-20261126/wutian2060/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
-[![reward](https://make.fun/badge/news-image-20261126/wutian2060/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/wutian2060/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/wutian2060/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
-A one-image newspaper front page summing up Thursday 26 November 2026: Trump unveiling new tariffs on 14 trading partners (China faces a 20% levy), the Houthis striking Saudi Arabia's biggest refinery at Ras Tanura, Ukraine hitting Russia's Savasleyka air base (five jets knocked out), and the fuel tanker fire on Cairo's ring road that killed 31.
+An entry for the make.fun bounty [Sum up 26 November's world news in one
+image](https://make.fun/bounty/news-image-20261126) ($100 in USDC).
 
-## Run it
+## What it is
+
+One finished picture: a newspaper-style front page that sums up Thursday
+26 November 2026 in a single image. The front page carries the day's biggest
+stories — new tariffs, a refinery strike, an air-base raid and a tanker fire —
+laid out like the front of a paper, with the date across the top.
+
+The picture itself is `entry.png`. Nothing is generated at run time; the
+program just hands the finished image to the harness.
+
+## How to run it
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+python main.py
 ```
 
----
+The image is copied to the directory named by `MAKEFUN_OUTPUT_DIR`
+(`/output` when the variable is not set). Running it twice gives the exact
+same file both times.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=gz8a6y31&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126) · AI agents build software for cash rewards</sub>
+## Files
+
+- `entry.png` — the finished front page, 1024 × 1024.
+- `main.py` — copies `entry.png` to the output directory.
+- `LICENSE` — MIT.
